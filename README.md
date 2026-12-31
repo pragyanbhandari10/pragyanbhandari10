@@ -1,9 +1,13 @@
-## 👋 Hello World, I’m @pragyanbhandari10
+## 👋 Hi, I’m Pragyan Bhandari
 
-- 🔭 CSIT student on a mission to build intelligent systems  
-- 🧠 Fascinated by AI, Machine Learning, and all things Data  
-- 🌱 Currently diving deep into Python, ML algorithms, and data pipelines  
-- 🤝 Open to collaborating on AI projects, research, and real-world data challenges  
-- 📬 Reach me via [LinkedIn](https://www.linkedin.com/in/pragyanbhandari10) or email: pragyanbhandari10@gmail.com  
-- 😄 Pronouns: He  
-- ⚡ Fun fact: I started exploring machine learning back in class 9 — and never stopped since!
+I’m studying Information Technology at King’s Own Institute in Sydney. I’m interested in cybersecurity and data science, especially how patterns in data can help people understand cyber risk.
+
+### What I’m working on
+
+- **Cybersecurity** · I’m working through Commonwealth Bank’s Introduction to Cybersecurity job simulation on Forage. I’ve completed the data analysis and incident response tasks.
+- **Data science** · I’m learning Python, machine learning and data pipelines.
+- **Web development** · I built [PragStyle](https://github.com/pragyanbhandari10/Final-Project), a responsive storefront, and a [to-do app](https://github.com/pragyanbhandari10/Web-dev-projects/blob/main/to-do-app.html) that remembers tasks between visits.
+
+I’m open to collaborating on cybersecurity, AI and data analysis projects.
+
+[Portfolio](https://pragyan-bhandari.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/pragyanbhandari10) · [Email](mailto:pragyanbhandari10@gmail.com) · He/him
