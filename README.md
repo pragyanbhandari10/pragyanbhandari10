@@ -10,4 +10,4 @@ I’m studying Information Technology at King’s Own Institute in Sydney. I’m
 
 I’m open to collaborating on cybersecurity, AI and data analysis projects.
 
-[Portfolio](https://pragyan-bhandari.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/pragyanbhandari10) · [Email](mailto:pragyanbhandari10@gmail.com) · He/him
+[Portfolio](https://pragyan-bhandari.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/pragyan-bhandari-345160253/) · [Email](mailto:pragyanbhandari10@gmail.com) · He/him
